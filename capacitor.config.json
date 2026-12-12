@@ -1,0 +1,6 @@
+{
+  "appId": "com.msproduction.studio",
+  "appName": "MS PRODUCTION",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
